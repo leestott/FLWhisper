@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SarahCare Transcribe</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>SarahCare Transcribe</h1>
+      <p>HIPAA-friendly, on-device medical transcription powered by Foundry Local + Whisper.</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" id="stat-model">whisper-medium</span>
+          <span class="stat-label">Model</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" id="stat-status">—</span>
+          <span class="stat-label">Service</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" id="stat-samples">0</span>
+          <span class="stat-label">Samples</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-illustration">
+      <div class="stethoscope"></div>
+      <div class="heartbeat"></div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="panel upload-panel">
+      <h2>Upload or choose sample</h2>
+      <div class="upload-area" id="dropzone">
+        <input type="file" id="fileInput" accept="audio/*" hidden />
+        <button id="chooseFileBtn" class="btn primary">Choose Audio File</button>
+        <p class="hint">Drag & drop or pick a file. Preview before transcribing.</p>
+      </div>
+      <div class="samples">
+        <h3>Sarah Demo Samples</h3>
+        <select id="sampleSelect" class="sample-select">
+          <option value="">-- Select a sample --</option>
+        </select>
+      </div>
+      <div class="preview">
+        <h3>Preview</h3>
+        <audio id="audioPlayer" controls preload="none"></audio>
+      </div>
+      <div class="transcription-options">
+        <h3>Transcription Options</h3>
+        <div class="option-group">
+          <label for="formatSelect">Export Format:</label>
+          <select id="formatSelect" class="format-select">
+            <option value="text" selected>Plain Text - Simple readable text</option>
+            <option value="json">JSON - Full transcription response</option>
+          </select>
+        </div>
+        <div class="format-description" id="formatDescription" style="background: rgba(255, 193, 7, 0.1); border-left: 3px solid #ffc107; padding: 10px; margin-top: 10px;">
+          <strong>⚠️ SDK Limitation:</strong> Microsoft.AI.Foundry.Local v0.8.2.1 does not support timestamp or segment-level output. 
+          Only the transcribed text is available. Future SDK versions may add timestamp support.
+        </div>
+      </div>
+      <button id="transcribeBtn" class="btn accent" disabled>Transcribe</button>
+      <div id="transcribeStatus" class="status"></div>
+    </section>
+
+    <section class="panel result-panel">
+      <div class="result-header">
+        <h2>Transcription Result</h2>
+        <button id="copyBtn" class="btn secondary" style="display: none;">Copy to Clipboard</button>
+      </div>
+      <pre id="resultText" class="result-text"></pre>
+      <div id="segments" class="segments"></div>
+    </section>
+  </main>
+
+  <footer class="footer">SarahCare Transcribe · Local, private, medical-grade transcription.</footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

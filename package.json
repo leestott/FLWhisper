@@ -1,0 +1,26 @@
+{
+  "name": "flwhisperdemo",
+  "version": "1.0.0",
+  "description": "[![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4)](https://dotnet.microsoft.com/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Foundry Local](https://img.shields.io/badge/Foundry-Local-blue)](https://learn.microsoft.com/windows/ai/local-ai)",
+  "main": "capture_screenshots.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leestott/FLWhisperDemo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/leestott/FLWhisperDemo/issues"
+  },
+  "homepage": "https://github.com/leestott/FLWhisperDemo#readme",
+  "devDependencies": {
+    "playwright": "^1.57.0"
+  }
+}
