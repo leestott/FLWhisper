@@ -59,8 +59,8 @@ A privacy-first medical transcription application that runs entirely on your loc
 
 ### 1. Clone the Repository
 ```powershell
-git clone https://github.com/yourusername/FLWhisper.git
-cd FLWhisperDemo
+git clone https://github.com/leestott/flwhisper.git
+cd flwhisper
 ```
 
 ### 2. Start Foundry Local & Download Model
@@ -288,7 +288,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 For issues and questions:
-- Open an [Issue](https://github.com/yourusername/FLWhisperDemo/issues)
+- Open an [Issue](https://github.com/leestott/flwhisper/issues)
 - Check the [docs folder](docs/)
 - Review [Foundry Local documentation](https://learn.microsoft.com/windows/ai/local-ai)
 
